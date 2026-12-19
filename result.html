@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock Result - Mohsin Educator (Demo)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Demo Project - Mohsin Educator. Official result nahi hai.</div>
+
+<div class="sheet">
+  <div class="head">
+    <img src="mono.jpg" alt="Mohsin Educator logo">
+    <div>
+      <h1>MOHSIN EDUCATOR</h1>
+      <h3>MOCK RESULT CARD - <span id="sessionView"></span></h3>
+      <span class="stamp">DEMO / NOT OFFICIAL</span>
+    </div>
+    <div class="spacer"></div>
+  </div>
+
+  <div class="idrow">
+    <div><b>Roll No:</b> <span id="rollView"></span></div>
+    <div><b>Reg. No:</b> <span id="regView"></span></div>
+  </div>
+
+  <div class="info">
+    <dl>
+      <dt>Name:</dt><dd id="nameView"></dd>
+      <dt>Father's Name:</dt><dd id="fatherView"></dd>
+      <dt>Institution:</dt><dd id="instView"></dd>
+      <dt>Group:</dt><dd id="groupView"></dd>
+    </dl>
+    <img id="photo" alt="Student photo">
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th style="text-align:left">Subject</th><th>Max</th><th>Obtained</th><th>Grade</th><th>Status</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+      <tfoot>
+        <tr><td class="sub">TOTAL</td><td colspan="2" id="totalView"></td><td colspan="2" id="statusView"></td></tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div class="notes">
+    <b>Note:</b> This is a demo result card made for a student project by Mohsin Educator. All names, roll numbers and marks are fictional. It is not an official document and has no connection with any board or government body.
+  </div>
+
+  <div class="foot">
+    <div><b>Declared on:</b> <span id="dateView"></span></div>
+    <img id="qr" alt="QR code">
+    <div class="sign"><div>Demo Controller (Not Real)</div></div>
+  </div>
+</div>
+
+<div class="actions">
+  <a class="btn" href="index.html">Wapas</a>
+  <button class="btn" onclick="window.print()">Print</button>
+</div>
+
+<p class="disclaimer"><b>Disclaimer:</b> Yeh students ke liye ek project hai. Yeh koi official website ya result portal nahi hai aur iska kisi board ya sarkari idaray se koi taluq nahi.</p>
+
+<script src="student.js"></script>
+</body>
+</html>

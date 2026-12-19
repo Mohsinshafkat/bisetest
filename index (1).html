@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohsin Educator - Mock Result Portal (Demo)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Demo Project - Mohsin Educator. Yeh koi official result portal nahi hai.</div>
+
+<header class="brand">
+  <img src="mono.jpg" alt="Mohsin Educator logo">
+  <div>
+    <h1>Mohsin Educator</h1>
+    <p>Mock Result Portal (Student Project)</p>
+  </div>
+</header>
+
+<main class="card">
+  <h2>Result dekhein</h2>
+  <form id="searchForm" autocomplete="off">
+    <div class="field">
+      <label for="rollNo">Roll No</label>
+      <input id="rollNo" type="text" inputmode="numeric" placeholder="Masalan: 100001">
+    </div>
+    <div class="field">
+      <label for="captchaInput">Captcha likhein</label>
+      <div class="captcha-row">
+        <div id="captchaText" aria-label="captcha"></div>
+        <button type="button" id="refreshCaptcha" aria-label="Captcha badlein">&#8635;</button>
+      </div>
+      <input id="captchaInput" type="text" maxlength="6" placeholder="Captcha">
+    </div>
+    <div class="error" id="errorMsg" role="alert"></div>
+    <button class="btn" type="submit">Result dekhein</button>
+  </form>
+</main>
+
+<p class="disclaimer"><b>Disclaimer:</b> Yeh students ke liye ek learning/demo project hai. Yeh koi official website ya result portal nahi hai aur iska kisi board ya sarkari idaray se koi taluq nahi. Is mein mojood tamam data farzi hai.</p>
+
+<script src="student.js"></script>
+</body>
+</html>
